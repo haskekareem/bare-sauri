@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"github.com/deenikarim/sauri"
+	"github.com/haskekareem/sauri"
 	"myapp/internal/model"
 )
 
