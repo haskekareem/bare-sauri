@@ -5,7 +5,6 @@ import (
 	"html/template"
 	"myapp/internal/model"
 	"net/http"
-	"strings"
 )
 
 type Controller struct {
@@ -13,11 +12,7 @@ type Controller struct {
 	Models  model.Models
 }
 
-var funsMap template.FuncMap = map[string]interface{}{
-	"upperCase": func(s string) string {
-		return strings.ToUpper(s)
-	},
-}
+var funsMap template.FuncMap = map[string]interface{}{}
 
 func (c *Controller) Home(w http.ResponseWriter, r *http.Request) {
 
