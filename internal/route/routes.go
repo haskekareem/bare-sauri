@@ -9,7 +9,7 @@ import (
 func Routes(a *app.Application) *chi.Mux {
 	// middleware must come before any routes
 
-	// add routes here
+	// add routes all here
 
 	a.AppSauri.Router.Get("/", a.AppController.Home)
 
