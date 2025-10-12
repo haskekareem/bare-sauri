@@ -3,7 +3,7 @@ module myapp
 go 1.24.2
 
 require (
-	github.com/haskekareem/sauri v1.0.0
+	github.com/haskekareem/sauri v1.0.1
 	github.com/upper/db/v4 v4.10.0
 )
 
